@@ -138,26 +138,6 @@
 </a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/RishvinReddy/mbox-viewer">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/project-mbox-viewer-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/projects/project-mbox-viewer-light.svg">
-  <img alt="mbox-viewer - Engineering project" src="./assets/projects/project-mbox-viewer-light.svg" width="100%">
-</picture>
-</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/RishvinReddy/HandMatrix">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/project-handmatrix-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/projects/project-handmatrix-light.svg">
-  <img alt="HandMatrix - Engineering project" src="./assets/projects/project-handmatrix-light.svg" width="100%">
-</picture>
-</a>
-</td>
-<td width="50%" valign="top">
 <a href="https://github.com/RishvinReddy/Gov-Payroll-System">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/project-gov-payroll-system-dark.svg">
@@ -167,8 +147,29 @@
 </a>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/RishvinReddy/n8n-ai-github-code-to-linkedin-publisher">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/project-n8n-ai-github-code-to-linkedin-publisher-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects/project-n8n-ai-github-code-to-linkedin-publisher-light.svg">
+  <img alt="n8n-ai-github-code-to-linkedin-publ… - Engineering project" src="./assets/projects/project-n8n-ai-github-code-to-linkedin-publisher-light.svg" width="100%">
+</picture>
+</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/RishvinReddy/mbox-viewer">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/project-mbox-viewer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects/project-mbox-viewer-light.svg">
+  <img alt="mbox-viewer - Engineering project" src="./assets/projects/project-mbox-viewer-light.svg" width="100%">
+</picture>
+</a>
+</td>
+</tr>
 </table>
 <!-- STARRED_REPOS_END -->
+
 
 
 
