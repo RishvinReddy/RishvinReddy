@@ -32,12 +32,6 @@
       "dark": "project-ai-security-guardian-dark.svg"
     },
     {
-      "repository": "Gov-Payroll-System",
-      "slug": "gov-payroll-system",
-      "light": "project-gov-payroll-system-light.svg",
-      "dark": "project-gov-payroll-system-dark.svg"
-    },
-    {
       "repository": "n8n-ai-github-code-to-linkedin-publisher",
       "slug": "n8n-ai-github-code-to-linkedin-publisher",
       "light": "project-n8n-ai-github-code-to-linkedin-publisher-light.svg",
@@ -48,6 +42,12 @@
       "slug": "mbox-viewer",
       "light": "project-mbox-viewer-light.svg",
       "dark": "project-mbox-viewer-dark.svg"
+    },
+    {
+      "repository": "HandMatrix",
+      "slug": "handmatrix",
+      "light": "project-handmatrix-light.svg",
+      "dark": "project-handmatrix-dark.svg"
     }
   ]
 }
