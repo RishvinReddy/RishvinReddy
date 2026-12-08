@@ -8,28 +8,28 @@
       "dark": "project-rishvinreddy-github-io-dark.svg"
     },
     {
-      "repository": "EcoBin-Smart-Waste-Management-System",
-      "slug": "ecobin-smart-waste-management-system",
-      "light": "project-ecobin-smart-waste-management-system-light.svg",
-      "dark": "project-ecobin-smart-waste-management-system-dark.svg"
-    },
-    {
       "repository": "rishvin-reddy-portfolio",
       "slug": "rishvin-reddy-portfolio",
       "light": "project-rishvin-reddy-portfolio-light.svg",
       "dark": "project-rishvin-reddy-portfolio-dark.svg"
     },
     {
-      "repository": "Rishvin-Labs",
-      "slug": "rishvin-labs",
-      "light": "project-rishvin-labs-light.svg",
-      "dark": "project-rishvin-labs-dark.svg"
+      "repository": "EcoBin-Smart-Waste-Management-System",
+      "slug": "ecobin-smart-waste-management-system",
+      "light": "project-ecobin-smart-waste-management-system-light.svg",
+      "dark": "project-ecobin-smart-waste-management-system-dark.svg"
     },
     {
       "repository": "AI-Security-Guardian",
       "slug": "ai-security-guardian",
       "light": "project-ai-security-guardian-light.svg",
       "dark": "project-ai-security-guardian-dark.svg"
+    },
+    {
+      "repository": "Rishvin-Labs",
+      "slug": "rishvin-labs",
+      "light": "project-rishvin-labs-light.svg",
+      "dark": "project-rishvin-labs-dark.svg"
     },
     {
       "repository": "n8n-ai-github-code-to-linkedin-publisher",
